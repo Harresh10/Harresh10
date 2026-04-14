@@ -1,35 +1,40 @@
 # Hi 👋, I'm Harresh Varma
 
-### AI-Integrated Full-Stack Developer | Data Scientist | IoT Enthusiast
-A Computer Science student at UTP with a focus on high-impact technical solutions and agritech innovation.
+### 🚀 About Me
+I am a high-achieving Computer Science undergraduate at Universiti Teknologi PETRONAS, specializing in AI-integrated full-stack development and data science. I have a proven track record of architecting complex systems, ranging from secure backend infrastructures and centralized database systems to predictive models handling over 1 million transactions. Beyond technical execution, I am a Dean's List awardee with extensive leadership experience, having served as a Project Director for international technical events like Google DevFest Singapore.
 
-![Profile views](https://komarev.com/ghpvc/?username=Harresh10&color=blue)
+## 🛠️ Technical Stack
 
----
-
-## 🚀 About Me
-* [cite_start]🎓 **Education**: Bachelor of Computer Science (Hons) at Universiti Teknologi PETRONAS (CGPA: 3.68)[cite: 78].
-* [cite_start]💼 **Upcoming**: Software Developer Intern at Kuala Lumpur Kepong Berhad (May 2026)[cite: 75].
-* [cite_start]🛠️ **Current Projects**: Architecting **RiceSense**, an IoT system for smart paddy field monitoring using C++ FSM[cite: 112, 115].
-* [cite_start]🤖 **AI focus**: Developed **CampusCare**, a MERN-stack mental health platform integrated with Google Gemini 2.0[cite: 103].
+### **Languages & Software Development**
+**Core Programming**: Python, Java (OOP, Swing), C++, and R Programming
+**Web Development**: MERN Stack (MongoDB, Express.js, React, Node.js), HTML5, CSS3, JavaScript, and Tailwind CSS
+**Legacy & Logic**: VB.NET and Java Swing for desktop application development
 
 ---
 
-## 🛠️ Technical Stack & Tools
-### Languages & Development
-[![My Skills](https://skill-icons.app/icons?i=py,java,cpp,js,react,nodejs,mongodb,express,html,css,tailwind,vite)](https://skill-icons.app)
-
-### Data Science & Networking
-[![My Skills](https://skill-icons.app/icons?i=r,mysql,arduino,figma,ps,ai)](https://skill-icons.app)
-
----
-
-## 📊 GitHub Stats
-![Harresh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Harresh10&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Harresh10&layout=compact&theme=tokyonight)
+### **Data Science & AI**
+**Machine Learning**: Random Forest, XGBoost, Logistic Regression, and scikit-learn Pipelines
+**Data Analytics**: Statistical analysis using R (dplyr, stringr), NumPy, Pandas, and SciPy
+**Visualization**: Matplotlib, Seaborn, and interactive dashboards via Streamlit
+**AI Integration**: Process automation and sentiment analysis using Google Gemini 2.0 AI
 
 ---
 
-## 🔗 Connect with me:
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harreshvarma)
-[![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harresh_22011071@utp.edu.my)
+### **Database & Infrastructure**
+**Database Management**: Oracle SQL and Relational Database Management Systems (RDBMS)
+**Querying**: Advanced SQL scripts involving multi-table JOINs, persistent views, and aggregation logic
+**Cloud & Automation**: Power Automate for workflow digitalization
+
+---
+
+### **Network & Hardware**
+**Networking**: TCP/IP, Routing Protocols, VLSM Subnetting, and Network Architecture
+**Analysis Tools**: Traffic analysis and packet sniffing using Wireshark and eNSP
+**Embedded Systems**: Arduino, Tinkercad, and Finite State Machine (FSM) implementation in C++
+
+---
+
+### **Creative & Collaborative Tools**
+**UI/UX & Design**: Figma, Adobe Illustrator, Adobe Photoshop, and Canva
+**Multimedia**: Capcut for video editing
+**Version Control**: Git and GitHub
